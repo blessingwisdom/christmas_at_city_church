@@ -1,0 +1,103 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//City Church Calabar//Christmas 2026 Line-up//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Christmas @ City Church Calabar 2026
+X-WR-TIMEZONE:Africa/Lagos
+BEGIN:VEVENT
+UID:ccc-2026-movie-night-1@citychurchcalabar.org
+DTSTAMP:20261201T075900Z
+DTSTART:20261211T180000Z
+DTEND:20261211T203000Z
+SUMMARY:Movie Night - Christmas @ City Church Calabar
+LOCATION:The BIG TENT, 98 Marian Road, Calabar
+DESCRIPTION:Spend Your Christmas @ City Church Calabar - Movie Night (7:00 PM WAT).
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Movie Night tomorrow at 7:00 PM at The BIG TENT, 98 Marian Road
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Movie Night starts in 1 hour (7:00 PM) at The BIG TENT, 98 Marian Road
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ccc-2026-open-mic-night@citychurchcalabar.org
+DTSTAMP:20261201T075900Z
+DTSTART:20261215T170000Z
+DTEND:20261215T193000Z
+SUMMARY:Open Mic Night - Christmas @ City Church Calabar
+LOCATION:The BIG TENT, 98 Marian Road, Calabar
+DESCRIPTION:Spend Your Christmas @ City Church Calabar - Open Mic Night (6:00 PM WAT).
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Open Mic Night tomorrow at 6:00 PM at The BIG TENT, 98 Marian Road
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Open Mic Night starts in 1 hour (6:00 PM) at The BIG TENT, 98 Marian Road
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ccc-2026-movie-night-2@citychurchcalabar.org
+DTSTAMP:20261201T075900Z
+DTSTART:20261218T180000Z
+DTEND:20261218T203000Z
+SUMMARY:Movie Night - Christmas @ City Church Calabar
+LOCATION:The BIG TENT, 98 Marian Road, Calabar
+DESCRIPTION:Spend Your Christmas @ City Church Calabar - Movie Night (7:00 PM WAT).
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Movie Night tomorrow at 7:00 PM at The BIG TENT, 98 Marian Road
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Movie Night starts in 1 hour (7:00 PM) at The BIG TENT, 98 Marian Road
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ccc-2026-christmas-concert@citychurchcalabar.org
+DTSTAMP:20261201T075900Z
+DTSTART:20261225T170000Z
+DTEND:20261225T200000Z
+SUMMARY:Christmas Concert - Christmas @ City Church Calabar
+LOCATION:The BIG TENT, 98 Marian Road, Calabar
+DESCRIPTION:Spend Your Christmas @ City Church Calabar - Christmas Concert (6:00 PM WAT).
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Christmas Concert tomorrow at 6:00 PM at The BIG TENT, 98 Marian Road
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Christmas Concert starts in 1 hour (6:00 PM) at The BIG TENT, 98 Marian Road
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ccc-2026-nye-service@citychurchcalabar.org
+DTSTAMP:20261201T075900Z
+DTSTART:20261231T210000Z
+DTEND:20270101T000000Z
+SUMMARY:New Year's Eve Service - City Church Calabar
+LOCATION:The BIG TENT, 98 Marian Road, Calabar
+DESCRIPTION:Spend Your Christmas @ City Church Calabar - New Year's Eve Service (10:00 PM WAT).
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: New Year's Eve Service tomorrow at 10:00 PM at The BIG TENT, 98 Marian Road
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Reminder: New Year's Eve Service starts in 1 hour (10:00 PM) at The BIG TENT, 98 Marian Road
+END:VALARM
+END:VEVENT
+END:VCALENDAR
