@@ -13,6 +13,11 @@ DTEND:20261211T203000Z
 SUMMARY:Movie Night - Christmas @ City Church Calabar
 LOCATION:The BIG TENT, 98 Marian Road, Calabar
 DESCRIPTION:Spend Your Christmas @ City Church Calabar - Movie Night (7:00 PM WAT).
+BEGIN: VALARM
+TRIGGER: -P2D
+ACTION: DISPLAY
+DESCRIPTION: Reminder: Movie Night in two days at 7:00 PM at The BIG TENT, 98 Marian Road.
+END: VALARM
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
@@ -32,6 +37,11 @@ DTEND:20261215T193000Z
 SUMMARY:Open Mic Night - Christmas @ City Church Calabar
 LOCATION:The BIG TENT, 98 Marian Road, Calabar
 DESCRIPTION:Spend Your Christmas @ City Church Calabar - Open Mic Night (6:00 PM WAT).
+BEGIN: VALARM
+TRIGGER: -P2D
+ACTION: DISPLAY
+DESCRIPTION: Reminder: Open Mic Night in two days at 6:00 PM at The BIG TENT, 98 Marian Road.
+END: VALARM
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
@@ -51,6 +61,11 @@ DTEND:20261218T203000Z
 SUMMARY:Movie Night - Christmas @ City Church Calabar
 LOCATION:The BIG TENT, 98 Marian Road, Calabar
 DESCRIPTION:Spend Your Christmas @ City Church Calabar - Movie Night (7:00 PM WAT).
+BEGIN: VALARM
+TRIGGER: -P2D
+ACTION: DISPLAY
+DESCRIPTION: Reminder: Movie Night in two days at 7:00 PM at The BIG TENT, 98 Marian Road.
+END: VALARM
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
@@ -70,6 +85,11 @@ DTEND:20261225T200000Z
 SUMMARY:Christmas Concert - Christmas @ City Church Calabar
 LOCATION:The BIG TENT, 98 Marian Road, Calabar
 DESCRIPTION:Spend Your Christmas @ City Church Calabar - Christmas Concert (6:00 PM WAT).
+BEGIN: VALARM
+TRIGGER: -P2D
+ACTION: DISPLAY
+DESCRIPTION: Reminder: Christmas Concert in two days at 6:00 PM at The BIG TENT, 98 Marian Road.
+END: VALARM
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
@@ -89,6 +109,11 @@ DTEND:20270101T000000Z
 SUMMARY:New Year's Eve Service - City Church Calabar
 LOCATION:The BIG TENT, 98 Marian Road, Calabar
 DESCRIPTION:Spend Your Christmas @ City Church Calabar - New Year's Eve Service (10:00 PM WAT).
+BEGIN: VALARM
+TRIGGER: -P2D
+ACTION: DISPLAY
+DESCRIPTION: Reminder: New Year's Eve Service in two days at 10:00 PM at The BIG TENT, 98 Marian Road
+END: VALARM
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
